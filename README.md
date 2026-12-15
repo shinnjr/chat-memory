@@ -66,4 +66,4 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+All Rights Reserved (Source-Available, View-Only). See [LICENSE](LICENSE).

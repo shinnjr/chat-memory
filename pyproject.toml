@@ -7,7 +7,7 @@ name = "chat-memory"
 version = "1.0.0"
 description = "Incremental SQLite FTS5 + trigram full-text and exact-substring search archive for AI coding chats"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "All Rights Reserved" }
 requires-python = ">=3.11"
 dependencies = []
 
